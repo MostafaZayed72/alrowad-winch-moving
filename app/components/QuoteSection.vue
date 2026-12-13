@@ -72,13 +72,13 @@ function submitQuote() {
 
         <!-- Quote Form -->
         <form
-          class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 text-slate-900 shadow-xl space-y-5"
+          class="lg:col-span-7 bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 text-slate-900 dark:text-white border border-transparent dark:border-slate-800 shadow-xl space-y-5"
           data-aos="fade-right"
           @submit.prevent="submitQuote"
         >
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label for="quote-name" class="block text-xs font-extrabold text-slate-700 mb-1.5">
+              <label for="quote-name" class="block text-xs font-extrabold text-slate-700 dark:text-slate-300 mb-1.5">
                 الاسم بالكامل
               </label>
               <input
@@ -87,12 +87,12 @@ function submitQuote() {
                 type="text"
                 required
                 placeholder="مثال: محمد أحمد"
-                class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm transition"
+                class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder:text-slate-400 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm transition"
               />
             </div>
 
             <div>
-              <label for="quote-phone" class="block text-xs font-extrabold text-slate-700 mb-1.5">
+              <label for="quote-phone" class="block text-xs font-extrabold text-slate-700 dark:text-slate-300 mb-1.5">
                 رقم الهاتف / واتساب
               </label>
               <input
@@ -102,12 +102,12 @@ function submitQuote() {
                 required
                 dir="ltr"
                 placeholder="0100 000 0000"
-                class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm text-right transition"
+                class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder:text-slate-400 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm text-right transition"
               />
             </div>
 
             <div>
-              <label for="quote-from" class="block text-xs font-extrabold text-slate-700 mb-1.5">
+              <label for="quote-from" class="block text-xs font-extrabold text-slate-700 dark:text-slate-300 mb-1.5">
                 من منطقة
               </label>
               <input
@@ -116,12 +116,12 @@ function submitQuote() {
                 type="text"
                 required
                 placeholder="مثال: مدينة نصر"
-                class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm transition"
+                class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder:text-slate-400 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm transition"
               />
             </div>
 
             <div>
-              <label for="quote-to" class="block text-xs font-extrabold text-slate-700 mb-1.5">
+              <label for="quote-to" class="block text-xs font-extrabold text-slate-700 dark:text-slate-300 mb-1.5">
                 إلى منطقة
               </label>
               <input
@@ -130,18 +130,18 @@ function submitQuote() {
                 type="text"
                 required
                 placeholder="مثال: التجمع الخامس"
-                class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm transition"
+                class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder:text-slate-400 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm transition"
               />
             </div>
 
             <div>
-              <label for="quote-floor" class="block text-xs font-extrabold text-slate-700 mb-1.5">
+              <label for="quote-floor" class="block text-xs font-extrabold text-slate-700 dark:text-slate-300 mb-1.5">
                 الدور (الطابق)
               </label>
               <select
                 id="quote-floor"
                 v-model="form.floor"
-                class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm bg-white transition"
+                class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm transition"
               >
                 <option>الدور الأول - الثالث</option>
                 <option>الدور الرابع - السادس</option>
@@ -151,13 +151,13 @@ function submitQuote() {
             </div>
 
             <div>
-              <label for="quote-service" class="block text-xs font-extrabold text-slate-700 mb-1.5">
+              <label for="quote-service" class="block text-xs font-extrabold text-slate-700 dark:text-slate-300 mb-1.5">
                 نوع الخدمة المطلوبة
               </label>
               <select
                 id="quote-service"
                 v-model="form.serviceType"
-                class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm bg-white transition"
+                class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm transition"
               >
                 <option>ونش هيدروليك + نقل عفش شامل</option>
                 <option>إيجار ونش رفع أثاث فقط</option>

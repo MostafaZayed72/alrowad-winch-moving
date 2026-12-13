@@ -22,17 +22,17 @@ const iconMap: Record<ServiceItem['icon'], any> = {
 </script>
 
 <template>
-  <section id="services" class="py-20 sm:py-24 bg-slate-50">
+  <section id="services" class="py-20 sm:py-24 bg-slate-50 dark:bg-slate-900/60 transition-colors duration-300">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <!-- Section Heading -->
       <div class="max-w-2xl mb-14" data-aos="fade-up">
-        <span class="text-brand-600 font-extrabold text-sm tracking-wide">
+        <span class="text-brand-600 dark:text-brand-400 font-extrabold text-sm tracking-wide">
           خدماتنا المتكاملة
         </span>
-        <h2 class="mt-2 text-3xl sm:text-4xl font-black text-slate-900 leading-tight">
+        <h2 class="mt-2 text-3xl sm:text-4xl font-black text-slate-900 dark:text-white leading-tight">
           كل ما تحتاجه لنقل أثاثك بأمان وسرعة
         </h2>
-        <p class="mt-4 text-slate-600 text-base sm:text-lg leading-relaxed">
+        <p class="mt-4 text-slate-600 dark:text-slate-300 text-base sm:text-lg leading-relaxed">
           نقدم منظومة متكاملة تبدأ من الفك والتغليف المحكم، مروراً بالرفع والإنزال بأحدث الأوناش الهيدروليكية، وحتى التركيب في منزلك الجديد.
         </p>
       </div>
@@ -42,29 +42,29 @@ const iconMap: Record<ServiceItem['icon'], any> = {
         <article
           v-for="(service, idx) in companyConfig.services"
           :key="service.id"
-          class="group bg-white rounded-3xl p-7 border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-brand-300 transition-all duration-300 flex flex-col justify-between"
+          class="group bg-white dark:bg-slate-900 rounded-3xl p-7 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:shadow-xl hover:border-brand-300 dark:hover:border-brand-500/50 transition-all duration-300 flex flex-col justify-between"
           data-aos="fade-up"
           :data-aos-delay="idx * 80"
         >
           <div>
             <div class="flex items-center justify-between gap-3 mb-6">
               <div
-                class="w-14 h-14 rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center group-hover:bg-brand-500 group-hover:text-white transition-colors duration-300"
+                class="w-14 h-14 rounded-2xl bg-brand-50 dark:bg-brand-500/15 text-brand-600 dark:text-brand-400 flex items-center justify-center group-hover:bg-brand-500 group-hover:text-white transition-colors duration-300"
               >
                 <component :is="iconMap[service.icon]" class="w-7 h-7" />
               </div>
               <span
-                class="text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700"
+                class="text-xs font-bold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300"
               >
                 {{ service.badge }}
               </span>
             </div>
 
-            <h3 class="text-xl font-extrabold text-slate-900 mb-3">
+            <h3 class="text-xl font-extrabold text-slate-900 dark:text-white mb-3">
               {{ service.title }}
             </h3>
 
-            <p class="text-slate-600 text-sm leading-relaxed mb-6">
+            <p class="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-6">
               {{ service.description }}
             </p>
 
@@ -72,7 +72,7 @@ const iconMap: Record<ServiceItem['icon'], any> = {
               <li
                 v-for="point in service.highlights"
                 :key="point"
-                class="flex items-center gap-2 text-sm text-slate-700 font-medium"
+                class="flex items-center gap-2 text-sm text-slate-700 dark:text-slate-200 font-medium"
               >
                 <Check class="w-4 h-4 text-brand-500 shrink-0" />
                 <span>{{ point }}</span>
@@ -84,7 +84,7 @@ const iconMap: Record<ServiceItem['icon'], any> = {
             :href="getWhatsappLink(`مرحباً، أرغب في الاستفسار عن خدمة: ${service.title}`)"
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center gap-2 text-sm font-extrabold text-brand-600 hover:text-brand-700 pt-4 border-t border-slate-100"
+            class="inline-flex items-center gap-2 text-sm font-extrabold text-brand-600 dark:text-brand-400 hover:text-brand-700 dark:hover:text-brand-300 pt-4 border-t border-slate-100 dark:border-slate-800"
           >
             <span>اطلب الخدمة الآن</span>
             <ArrowLeft class="w-4 h-4 transition-transform group-hover:-translate-x-1" />

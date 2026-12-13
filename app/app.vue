@@ -30,6 +30,12 @@ const structuredData = {
   ],
 }
 
+const { initTheme } = useTheme()
+
+onMounted(() => {
+  initTheme()
+})
+
 useHead({
   script: [
     {
@@ -41,7 +47,10 @@ useHead({
 </script>
 
 <template>
-  <div dir="rtl" class="min-h-screen flex flex-col bg-white text-slate-900">
+  <div
+    dir="rtl"
+    class="min-h-screen flex flex-col bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors duration-300"
+  >
     <NuxtRouteAnnouncer />
     <AppHeader />
 
