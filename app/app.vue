@@ -36,6 +36,15 @@ onMounted(() => {
   initTheme()
 })
 
+const requestUrl = useRequestURL()
+const shareLogoUrl = `${requestUrl.origin}/images/logo.jpg`
+
+useSeoMeta({
+  ogUrl: requestUrl.href,
+  ogImage: shareLogoUrl,
+  twitterImage: shareLogoUrl,
+})
+
 useHead({
   script: [
     {

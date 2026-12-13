@@ -40,6 +40,7 @@ export default defineNuxtConfig({
         { name: 'robots', content: 'index, follow' },
         { property: 'og:type', content: 'website' },
         { property: 'og:locale', content: 'ar_EG' },
+        { property: 'og:site_name', content: 'شركة أوناش حمزة خدمة 24 ساعة' },
         {
           property: 'og:title',
           content: 'أوناش حمزة | ونش رفع عفش هيدروليك ونقل أثاث بأمان تام',
@@ -47,13 +48,20 @@ export default defineNuxtConfig({
         {
           property: 'og:description',
           content:
-            'أحدث أوناش رفع الأثاث الهيدروليكية وسيارات النقل المغلقة مع فريق متخصص في الفك والتركيب والتغليف الاحترافي.',
+            'أحدث أوناش رفع الأثاث الهيدروليكية وسيارات النقل المغلقة في الإسكندرية وجميع المحافظات مع فريق متخصص في الفك والتركيب والتغليف الاحترافي.',
         },
-        { property: 'og:image', content: '/images/hero-winch.jpg' },
+        { property: 'og:image', content: 'https://awnash-hamza.com/images/logo.jpg' },
+        { property: 'og:image:secure_url', content: 'https://awnash-hamza.com/images/logo.jpg' },
+        { property: 'og:image:type', content: 'image/jpeg' },
+        { property: 'og:image:width', content: '1024' },
+        { property: 'og:image:height', content: '1024' },
+        { property: 'og:image:alt', content: 'شعار شركة أوناش حمزة لرفع ونقل الأثاث' },
         { name: 'twitter:card', content: 'summary_large_image' },
+        { name: 'twitter:image', content: 'https://awnash-hamza.com/images/logo.jpg' },
       ],
       link: [
         { rel: 'icon', type: 'image/jpeg', href: '/images/logo.jpg' },
+        { rel: 'apple-touch-icon', href: '/images/logo.jpg' },
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
         {
           rel: 'preconnect',
