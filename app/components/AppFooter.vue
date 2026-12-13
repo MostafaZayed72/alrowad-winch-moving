@@ -1,0 +1,107 @@
+<script setup lang="ts">
+import { Phone, MapPin, Clock, Facebook, MessageCircle } from 'lucide-vue-next'
+import { companyConfig, getWhatsappLink } from '~/config/company'
+
+const currentYear = new Date().getFullYear()
+</script>
+
+<template>
+  <footer class="bg-slate-950 text-slate-300 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-24">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <!-- Brand Column -->
+        <div class="space-y-4">
+          <BrandLogo dark size="md" />
+          <p class="text-sm text-slate-400 leading-relaxed">
+            {{ companyConfig.description }}
+          </p>
+          <div class="flex items-center gap-3 pt-2">
+            <a
+              :href="companyConfig.facebookUrl"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="صفحتنا على فيسبوك"
+              class="w-10 h-10 rounded-xl bg-white/5 hover:bg-brand-500 text-slate-300 hover:text-white flex items-center justify-center transition-colors duration-200"
+            >
+              <Facebook class="w-5 h-5" />
+            </a>
+            <a
+              :href="getWhatsappLink()"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="تواصل عبر واتساب"
+              class="w-10 h-10 rounded-xl bg-white/5 hover:bg-emerald-500 text-slate-300 hover:text-white flex items-center justify-center transition-colors duration-200"
+            >
+              <MessageCircle class="w-5 h-5" />
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="text-white font-extrabold text-base mb-4">روابط سريعة</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li>
+              <a href="#services" class="hover:text-brand-400 transition-colors">خدمات الأوناش والنقل</a>
+            </li>
+            <li>
+              <a href="#fleet" class="hover:text-brand-400 transition-colors">أسطول الأوناش والسيارات</a>
+            </li>
+            <li>
+              <a href="#process" class="hover:text-brand-400 transition-colors">كيف نعمل؟</a>
+            </li>
+            <li>
+              <a href="#quote" class="hover:text-brand-400 transition-colors">اطلب عرض سعر فوري</a>
+            </li>
+            <li>
+              <a href="#faq" class="hover:text-brand-400 transition-colors">الأسئلة الشائعة</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Coverage Areas -->
+        <div>
+          <h3 class="text-white font-extrabold text-base mb-4">مناطق الخدمة</h3>
+          <div class="flex flex-wrap gap-2">
+            <span
+              v-for="area in companyConfig.coverageAreas.slice(0, 8)"
+              :key="area"
+              class="text-xs px-2.5 py-1 rounded-lg bg-white/5 text-slate-300 border border-white/10"
+            >
+              {{ area }}
+            </span>
+          </div>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="space-y-4">
+          <h3 class="text-white font-extrabold text-base mb-4">تواصل معنا</h3>
+          <div class="space-y-3 text-sm">
+            <a
+              :href="`tel:${companyConfig.phone}`"
+              class="flex items-center gap-3 text-slate-300 hover:text-brand-400 transition-colors"
+            >
+              <Phone class="w-4 h-4 text-brand-500 shrink-0" />
+              <span dir="ltr" class="font-bold">{{ companyConfig.phoneDisplay }}</span>
+            </a>
+            <div class="flex items-start gap-3 text-slate-400">
+              <Clock class="w-4 h-4 text-brand-500 shrink-0 mt-0.5" />
+              <span>{{ companyConfig.workingHours }}</span>
+            </div>
+            <div class="flex items-start gap-3 text-slate-400">
+              <MapPin class="w-4 h-4 text-brand-500 shrink-0 mt-0.5" />
+              <span>{{ companyConfig.mainAddress }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="mt-12 pt-6 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500"
+      >
+        <p>© {{ currentYear }} {{ companyConfig.fullName }}. جميع الحقوق محفوظة.</p>
+        <p>مصمم بأعلى معايير الأداء وتجربة المستخدم و SEO</p>
+      </div>
+    </div>
+  </footer>
+</template>

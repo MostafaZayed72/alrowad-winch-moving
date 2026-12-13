@@ -1,0 +1,102 @@
+<script setup lang="ts">
+import { CheckCircle2, Phone } from 'lucide-vue-next'
+import { companyConfig } from '~/config/company'
+</script>
+
+<template>
+  <section id="fleet" class="py-20 sm:py-24 bg-white overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+      <!-- Row 1: Hydraulic Winches & Fleet -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div class="lg:col-span-6" data-aos="fade-left">
+          <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200">
+            <img
+              src="/images/moving-fleet.jpg"
+              alt="سيارة نقل عفش مغلقة ومجهزة من أسطول شركة الرواد"
+              class="w-full h-[360px] sm:h-[420px] object-cover"
+              loading="lazy"
+            />
+            <div
+              class="absolute bottom-4 right-4 left-4 bg-slate-950/85 backdrop-blur-md text-white rounded-2xl p-4 flex items-center justify-between"
+            >
+              <div>
+                <p class="text-xs text-brand-400 font-bold">أسطول حديث 2026</p>
+                <p class="text-sm font-extrabold">سيارات مغلقة ومبطنة بالكامل</p>
+              </div>
+              <span class="px-3 py-1 rounded-xl bg-brand-500 text-xs font-extrabold">
+                مقاسات متعددة
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 space-y-6" data-aos="fade-right">
+          <span class="text-brand-600 font-extrabold text-sm">
+            تجهيزات عالمية لسلامة منقولاتك
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-black text-slate-900 leading-tight">
+            أوناش هيدروليك حديثة وسيارات نقل مغلقة لجميع المسافات
+          </h2>
+          <p class="text-slate-600 text-base leading-relaxed">
+            نعتمد على أحدث جيل من الأوناش الهيدروليكية الألمانية والإيطالية المزودة بأنظمة اتزان تلقائية ومنصة مبطنة تمنع احتكاك الأثاث بواجهة العقار، بالإضافة إلى سيارات نقل مغلقة تحمي العفش من الشمس والأمطار.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
+            <div class="flex items-start gap-2.5">
+              <CheckCircle2 class="w-5 h-5 text-brand-500 shrink-0 mt-0.5" />
+              <span class="text-sm font-bold text-slate-800">وصول حتى الدور الـ 25 بأمان</span>
+            </div>
+            <div class="flex items-start gap-2.5">
+              <CheckCircle2 class="w-5 h-5 text-brand-500 shrink-0 mt-0.5" />
+              <span class="text-sm font-bold text-slate-800">أوناش مخصصة للشوارع الضيقة</span>
+            </div>
+            <div class="flex items-start gap-2.5">
+              <CheckCircle2 class="w-5 h-5 text-brand-500 shrink-0 mt-0.5" />
+              <span class="text-sm font-bold text-slate-800">صناديق سيارات مبطنة بالفوم</span>
+            </div>
+            <div class="flex items-start gap-2.5">
+              <CheckCircle2 class="w-5 h-5 text-brand-500 shrink-0 mt-0.5" />
+              <span class="text-sm font-bold text-slate-800">تتبع فوري والتزام بالمواعيد</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 2: Professional Packing & Carpentry -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div class="lg:col-span-6 order-2 lg:order-1 space-y-6" data-aos="fade-left">
+          <span class="text-brand-600 font-extrabold text-sm">
+            فريق مدرب وخامات تغليف مستوردة
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-black text-slate-900 leading-tight">
+            تغليف احترافي وفك وتركيب على يد فنيين متخصصين
+          </h2>
+          <p class="text-slate-600 text-base leading-relaxed">
+            لا تقتصر خدمتنا على الرفع والنقل فقط؛ بل نوفر نجارين وفنيي تكييف وكهرباء لفك جميع الغرف والمطابخ والأجهزة وتغليفها بالبابلز والكراتين المقواة قبل تحريكها، ثم إعادة تركيبها بدقة في منزلك الجديد.
+          </p>
+
+          <div class="pt-2">
+            <a
+              :href="`tel:${companyConfig.phone}`"
+              class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl bg-slate-900 hover:bg-brand-500 text-white font-bold text-sm transition-colors duration-300"
+            >
+              <Phone class="w-4 h-4" />
+              <span>احجز معاينة مجانية الآن</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 order-1 lg:order-2" data-aos="fade-right">
+          <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200">
+            <img
+              src="/images/packing-service.jpg"
+              alt="فريق تغليف الأثاث المحترف أثناء تغليف الأريكة بالبابلز والاسترتش"
+              class="w-full h-[360px] sm:h-[420px] object-cover"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</template>

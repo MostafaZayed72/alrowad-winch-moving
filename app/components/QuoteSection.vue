@@ -1,0 +1,189 @@
+<script setup lang="ts">
+import { reactive, ref } from 'vue'
+import { Send, Phone, CheckCircle2, MessageCircle } from 'lucide-vue-next'
+import { companyConfig, getWhatsappLink } from '~/config/company'
+
+const form = reactive({
+  name: '',
+  phone: '',
+  fromArea: '',
+  toArea: '',
+  floor: 'الدور الثالث',
+  serviceType: 'ونش هيدروليك + نقل عفش شامل',
+})
+
+const submitted = ref(false)
+
+function submitQuote() {
+  const message = [
+    `مرحباً شركة ${companyConfig.fullName}، أرغب في الحصول على عرض سعر:`,
+    `• الاسم: ${form.name || 'غير محدد'}`,
+    `• الهاتف: ${form.phone || 'غير محدد'}`,
+    `• من منطقة: ${form.fromArea || 'غير محدد'}`,
+    `• إلى منطقة: ${form.toArea || 'غير محدد'}`,
+    `• الدور: ${form.floor}`,
+    `• الخدمة المطلوبة: ${form.serviceType}`,
+  ].join('\n')
+
+  submitted.value = true
+  window.open(getWhatsappLink(message), '_blank', 'noopener,noreferrer')
+}
+</script>
+
+<template>
+  <section id="quote" class="py-20 sm:py-24 bg-slate-950 text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div
+        class="rounded-3xl bg-gradient-to-br from-slate-900 to-slate-900/90 border border-white/10 p-6 sm:p-10 lg:p-12 shadow-2xl grid grid-cols-1 lg:grid-cols-12 gap-10 items-center"
+      >
+        <!-- Left Info -->
+        <div class="lg:col-span-5 space-y-6" data-aos="fade-left">
+          <span class="text-brand-400 font-extrabold text-sm">
+            عرض سعر فوري بدون التزام
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-black text-white leading-tight">
+            احسب تكلفة نقل عفشك أو حجز الونش في دقيقة
+          </h2>
+          <p class="text-slate-300 text-base leading-relaxed">
+            أدخل بيانات نقلك وسنرسل لك التفاصيل مباشرة عبر واتساب مع أنسب سعر وخطة تنفيذ في الموعد الذي يناسبك.
+          </p>
+
+          <div class="space-y-3 pt-2">
+            <div class="flex items-center gap-3 text-sm text-slate-200">
+              <CheckCircle2 class="w-5 h-5 text-brand-500 shrink-0" />
+              <span>سعر نهائي واضح بدون أي مصاريف خفية</span>
+            </div>
+            <div class="flex items-center gap-3 text-sm text-slate-200">
+              <CheckCircle2 class="w-5 h-5 text-brand-500 shrink-0" />
+              <span>رد فوري خلال دقائق على مدار 24 ساعة</span>
+            </div>
+          </div>
+
+          <div class="pt-4">
+            <a
+              :href="`tel:${companyConfig.phone}`"
+              class="inline-flex items-center gap-3 px-6 py-3.5 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/15 text-white font-bold text-sm transition-colors"
+            >
+              <Phone class="w-4 h-4 text-brand-400" />
+              <span>أو اتصل مباشرة: <span dir="ltr">{{ companyConfig.phoneDisplay }}</span></span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quote Form -->
+        <form
+          class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 text-slate-900 shadow-xl space-y-5"
+          data-aos="fade-right"
+          @submit.prevent="submitQuote"
+        >
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="quote-name" class="block text-xs font-extrabold text-slate-700 mb-1.5">
+                الاسم بالكامل
+              </label>
+              <input
+                id="quote-name"
+                v-model="form.name"
+                type="text"
+                required
+                placeholder="مثال: محمد أحمد"
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm transition"
+              />
+            </div>
+
+            <div>
+              <label for="quote-phone" class="block text-xs font-extrabold text-slate-700 mb-1.5">
+                رقم الهاتف / واتساب
+              </label>
+              <input
+                id="quote-phone"
+                v-model="form.phone"
+                type="tel"
+                required
+                dir="ltr"
+                placeholder="0100 000 0000"
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm text-right transition"
+              />
+            </div>
+
+            <div>
+              <label for="quote-from" class="block text-xs font-extrabold text-slate-700 mb-1.5">
+                من منطقة
+              </label>
+              <input
+                id="quote-from"
+                v-model="form.fromArea"
+                type="text"
+                required
+                placeholder="مثال: مدينة نصر"
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm transition"
+              />
+            </div>
+
+            <div>
+              <label for="quote-to" class="block text-xs font-extrabold text-slate-700 mb-1.5">
+                إلى منطقة
+              </label>
+              <input
+                id="quote-to"
+                v-model="form.toArea"
+                type="text"
+                required
+                placeholder="مثال: التجمع الخامس"
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm transition"
+              />
+            </div>
+
+            <div>
+              <label for="quote-floor" class="block text-xs font-extrabold text-slate-700 mb-1.5">
+                الدور (الطابق)
+              </label>
+              <select
+                id="quote-floor"
+                v-model="form.floor"
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm bg-white transition"
+              >
+                <option>الدور الأول - الثالث</option>
+                <option>الدور الرابع - السادس</option>
+                <option>الدور السابع - العاشر</option>
+                <option>أعلى من الدور العاشر</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="quote-service" class="block text-xs font-extrabold text-slate-700 mb-1.5">
+                نوع الخدمة المطلوبة
+              </label>
+              <select
+                id="quote-service"
+                v-model="form.serviceType"
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm bg-white transition"
+              >
+                <option>ونش هيدروليك + نقل عفش شامل</option>
+                <option>إيجار ونش رفع أثاث فقط</option>
+                <option>فك وتركيب وتغليف ونقل</option>
+                <option>نقل شركة أو مكتب</option>
+              </select>
+            </div>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full py-4 px-6 rounded-2xl bg-brand-500 hover:bg-brand-600 text-white font-extrabold text-base shadow-lg shadow-brand-500/25 flex items-center justify-center gap-2.5 transition-all duration-200 cursor-pointer"
+          >
+            <MessageCircle class="w-5 h-5" />
+            <span>إرسال الطلب عبر واتساب والحصول على السعر</span>
+            <Send class="w-4 h-4" />
+          </button>
+
+          <p
+            v-if="submitted"
+            class="text-center text-xs font-bold text-emerald-600 bg-emerald-50 py-2.5 px-4 rounded-xl"
+          >
+            تم تجهيز رسالتك وفتح واتساب! فريقنا جاهز للرد عليك فوراً.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+</template>
