@@ -93,7 +93,7 @@ withDefaults(
         class="text-[11px] font-bold"
         :class="dark ? 'text-slate-300' : 'text-slate-500'"
       >
-        لرفع ونقل الأثاث
+        للنقل والشحن إلى جميع الجهات
       </span>
     </div>
   </NuxtLink>

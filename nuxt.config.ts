@@ -29,7 +29,7 @@ export default defineNuxtConfig({
         {
           name: 'description',
           content:
-            'شركة أوناش حمزة لرفع ونقل الأثاث وشحن البضائع في الإسكندرية (ميامي الجديدة) ومطروح والبحيرة وكفر الشيخ والقاهرة والغردقة وجميع المحافظات. خدمة 24 ساعة بأحدث الأوناش الهيدروليكية.',
+            'شركة أوناش حمزة للنقل والشحن إلى جميع الجهات في الإسكندرية (ميامي الجديدة) ومطروح والبحيرة وكفر الشيخ والقاهرة والغردقة وجميع المحافظات. خدمة 24 ساعة بأحدث الأوناش الهيدروليكية.',
         },
         {
           name: 'keywords',
@@ -40,10 +40,10 @@ export default defineNuxtConfig({
         { name: 'robots', content: 'index, follow' },
         { property: 'og:type', content: 'website' },
         { property: 'og:locale', content: 'ar_EG' },
-        { property: 'og:site_name', content: 'شركة أوناش حمزة خدمة 24 ساعة' },
+        { property: 'og:site_name', content: 'أوناش حمزة للنقل والشحن إلى جميع الجهات' },
         {
           property: 'og:title',
-          content: 'أوناش حمزة | ونش رفع عفش هيدروليك ونقل أثاث بأمان تام',
+          content: 'أوناش حمزة للنقل والشحن إلى جميع الجهات | ونش رفع عفش هيدروليك',
         },
         {
           property: 'og:description',
@@ -55,7 +55,7 @@ export default defineNuxtConfig({
         { property: 'og:image:type', content: 'image/jpeg' },
         { property: 'og:image:width', content: '1024' },
         { property: 'og:image:height', content: '1024' },
-        { property: 'og:image:alt', content: 'شعار شركة أوناش حمزة لرفع ونقل الأثاث' },
+        { property: 'og:image:alt', content: 'شعار أوناش حمزة للنقل والشحن إلى جميع الجهات' },
         { name: 'twitter:card', content: 'summary_large_image' },
         { name: 'twitter:image', content: 'https://awnash-hamza.com/images/logo.jpg' },
       ],
