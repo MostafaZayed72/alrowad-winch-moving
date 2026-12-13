@@ -50,14 +50,14 @@ export default defineNuxtConfig({
           content:
             'أحدث أوناش رفع الأثاث الهيدروليكية وسيارات النقل المغلقة في الإسكندرية وجميع المحافظات مع فريق متخصص في الفك والتركيب والتغليف الاحترافي.',
         },
-        { property: 'og:image', content: 'https://awnash-hamza.com/images/logo.jpg' },
-        { property: 'og:image:secure_url', content: 'https://awnash-hamza.com/images/logo.jpg' },
+        { property: 'og:image', content: 'https://awnashhamza.com/images/logo.jpg' },
+        { property: 'og:image:secure_url', content: 'https://awnashhamza.com/images/logo.jpg' },
         { property: 'og:image:type', content: 'image/jpeg' },
         { property: 'og:image:width', content: '1024' },
         { property: 'og:image:height', content: '1024' },
         { property: 'og:image:alt', content: 'شعار أوناش حمزة للنقل والشحن إلى جميع الجهات' },
         { name: 'twitter:card', content: 'summary_large_image' },
-        { name: 'twitter:image', content: 'https://awnash-hamza.com/images/logo.jpg' },
+        { name: 'twitter:image', content: 'https://awnashhamza.com/images/logo.jpg' },
       ],
       link: [
         { rel: 'icon', type: 'image/jpeg', href: '/images/logo.jpg' },
