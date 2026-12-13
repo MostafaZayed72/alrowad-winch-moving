@@ -44,7 +44,7 @@ import { companyConfig } from '~/config/company'
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
             <div class="flex items-start gap-2.5">
               <CheckCircle2 class="w-5 h-5 text-brand-500 shrink-0 mt-0.5" />
-              <span class="text-sm font-bold text-slate-800 dark:text-slate-200">وصول حتى الدور الـ 25 بأمان</span>
+              <span class="text-sm font-bold text-slate-800 dark:text-slate-200">وصول حتى الدور الـ 17 بأمان</span>
             </div>
             <div class="flex items-start gap-2.5">
               <CheckCircle2 class="w-5 h-5 text-brand-500 shrink-0 mt-0.5" />

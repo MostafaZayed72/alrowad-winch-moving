@@ -67,7 +67,7 @@ import { companyConfig, getWhatsappLink } from '~/config/company'
           <div class="flex flex-wrap items-center gap-x-8 gap-y-3 pt-4 text-sm text-slate-300">
             <div class="flex items-center gap-2">
               <ArrowUpFromLine class="w-4 h-4 text-brand-400" />
-              <span>ارتفاع حتى الدور 25</span>
+              <span>ارتفاع حتى الدور 17</span>
             </div>
             <div class="flex items-center gap-2">
               <ShieldCheck class="w-4 h-4 text-brand-400" />
