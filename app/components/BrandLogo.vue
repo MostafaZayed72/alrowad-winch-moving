@@ -19,57 +19,61 @@ withDefaults(
     class="inline-flex items-center gap-3 group focus:outline-none"
     :aria-label="companyConfig.fullName"
   >
+    <!-- Professional Orange Hydraulic Crane & Shield Emblem -->
     <div
-      class="relative flex items-center justify-center rounded-xl transition-transform duration-300 group-hover:scale-105"
+      class="relative flex items-center justify-center rounded-2xl transition-all duration-300 group-hover:scale-105 shadow-md"
       :class="[
-        size === 'sm' ? 'w-10 h-10' : size === 'lg' ? 'w-14 h-14' : 'w-11 h-11',
-        dark ? 'bg-white/10 ring-1 ring-white/15' : 'bg-brand-50 ring-1 ring-brand-200/70'
+        size === 'sm' ? 'w-10 h-10' : size === 'lg' ? 'w-14 h-14' : 'w-12 h-12',
+        dark
+          ? 'bg-gradient-to-br from-brand-500 to-brand-600 shadow-brand-500/25'
+          : 'bg-gradient-to-br from-brand-500 to-brand-600 shadow-brand-500/20'
       ]"
     >
       <svg
         viewBox="0 0 64 64"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
-        class="w-4/5 h-4/5"
+        class="w-3/4 h-3/4"
         aria-hidden="true"
       >
-        <!-- Crane Boom (Orange) -->
+        <!-- Hydraulic Crane Mast & Boom -->
         <path
-          d="M12 52V28L38 10L44 15L22 31V52H12Z"
-          fill="#F97316"
+          d="M14 50V27L38 11L43 16L23 30V50H14Z"
+          fill="#FFFFFF"
         />
         <!-- Hydraulic Piston -->
         <path
-          d="M18 39L32 23"
-          stroke="#EA580C"
+          d="M19 38L31 24"
+          stroke="#FED7AA"
           stroke-width="3"
           stroke-linecap="round"
         />
-        <!-- Hook Cable & Hook -->
+        <!-- Cable & Hook -->
         <path
-          d="M41 13V24"
-          stroke="#F97316"
+          d="M40.5 14V24"
+          stroke="#FFFFFF"
           stroke-width="2.5"
           stroke-linecap="round"
         />
         <path
-          d="M41 24C43.5 24 45 25.8 45 27.8C45 29.8 43.2 31.2 41 31.2C39.3 31.2 38 30 37.8 28.5"
-          stroke="#F97316"
+          d="M40.5 24C42.8 24 44.3 25.7 44.3 27.6C44.3 29.5 42.6 31 40.5 31C38.8 31 37.6 29.8 37.4 28.4"
+          stroke="#FFFFFF"
           stroke-width="2.5"
           stroke-linecap="round"
         />
-        <!-- House / Furniture Silhouette -->
+        <!-- House / Furniture Box Silhouette -->
         <path
-          d="M25 36L38 27L52 36V52H36"
-          :stroke="dark ? '#FFFFFF' : '#0F172A'"
+          d="M27 36L39 28L50 36V50H36"
+          stroke="#0F172A"
           stroke-width="4.5"
           stroke-linecap="round"
           stroke-linejoin="round"
         />
+        <!-- Base Line -->
         <path
-          d="M12 52H28"
-          stroke="#F97316"
-          stroke-width="4.5"
+          d="M12 50H30"
+          stroke="#FFFFFF"
+          stroke-width="4"
           stroke-linecap="round"
         />
       </svg>
@@ -77,20 +81,19 @@ withDefaults(
 
     <div class="flex flex-col leading-tight">
       <span
-        class="font-extrabold tracking-tight"
+        class="font-black tracking-tight"
         :class="[
           size === 'sm' ? 'text-lg' : size === 'lg' ? 'text-2xl' : 'text-xl',
           dark ? 'text-white' : 'text-slate-900'
         ]"
       >
-        {{ companyConfig.name }}
-        <span class="text-brand-500">للأوناش</span>
+        أوناش <span class="text-brand-500">حمزة</span>
       </span>
       <span
-        class="text-[11px] font-semibold"
-        :class="dark ? 'text-slate-400' : 'text-slate-500'"
+        class="text-[11px] font-bold"
+        :class="dark ? 'text-slate-300' : 'text-slate-500'"
       >
-        ونقل وتغليف الأثاث
+        لرفع ونقل الأثاث
       </span>
     </div>
   </NuxtLink>

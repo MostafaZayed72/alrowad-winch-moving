@@ -41,7 +41,7 @@ useHead({
 </script>
 
 <template>
-  <div class="min-h-screen flex flex-col bg-white text-slate-900">
+  <div dir="rtl" class="min-h-screen flex flex-col bg-white text-slate-900">
     <NuxtRouteAnnouncer />
     <AppHeader />
 

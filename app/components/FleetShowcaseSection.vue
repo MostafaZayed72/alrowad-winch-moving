@@ -12,7 +12,7 @@ import { companyConfig } from '~/config/company'
           <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200">
             <img
               src="/images/moving-fleet.jpg"
-              alt="سيارة نقل عفش مغلقة ومجهزة من أسطول شركة الرواد"
+              alt="سيارة نقل عفش مغلقة ومجهزة من أسطول شركة أوناش حمزة"
               class="w-full h-[360px] sm:h-[420px] object-cover"
               loading="lazy"
             />
