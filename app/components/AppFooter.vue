@@ -84,6 +84,19 @@ const currentYear = new Date().getFullYear()
               <Phone class="w-4 h-4 text-brand-500 shrink-0" />
               <span dir="ltr" class="font-bold">{{ companyConfig.phoneDisplay }}</span>
             </a>
+            <a
+              :href="`tel:${companyConfig.secondaryPhone}`"
+              class="flex items-center gap-3 text-slate-300 hover:text-brand-400 transition-colors"
+            >
+              <Phone class="w-4 h-4 text-brand-500 shrink-0" />
+              <span dir="ltr" class="font-bold">{{ companyConfig.secondaryPhoneDisplay }} (واتساب)</span>
+            </a>
+            <a
+              :href="`mailto:${companyConfig.email}`"
+              class="flex items-center gap-3 text-slate-400 hover:text-brand-400 transition-colors break-all"
+            >
+              <span dir="ltr">{{ companyConfig.email }}</span>
+            </a>
             <div class="flex items-start gap-3 text-slate-400">
               <Clock class="w-4 h-4 text-brand-500 shrink-0 mt-0.5" />
               <span>{{ companyConfig.workingHours }}</span>
@@ -92,6 +105,14 @@ const currentYear = new Date().getFullYear()
               <MapPin class="w-4 h-4 text-brand-500 shrink-0 mt-0.5" />
               <span>{{ companyConfig.mainAddress }}</span>
             </div>
+            <a
+              :href="companyConfig.tiktokUrl"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-block text-xs font-bold text-brand-400 hover:text-brand-300 pt-1"
+            >
+              تابعنا على تيك توك (@wnshhmzaa064) ←
+            </a>
           </div>
         </div>
       </div>

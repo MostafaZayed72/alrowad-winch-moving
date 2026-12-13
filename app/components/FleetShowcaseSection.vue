@@ -11,8 +11,8 @@ import { companyConfig } from '~/config/company'
         <div class="lg:col-span-6" data-aos="fade-left">
           <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200 dark:border-slate-800">
             <img
-              src="/images/moving-fleet.jpg"
-              alt="سيارة نقل عفش مغلقة ومجهزة من أسطول شركة أوناش حمزة"
+              src="/images/real-fleet.jpg"
+              alt="أسطول أوناش حمزة الهيدروليك وسيارات نقل الأثاث المغلقة"
               class="w-full h-[360px] sm:h-[420px] object-cover"
               loading="lazy"
             />
@@ -20,11 +20,11 @@ import { companyConfig } from '~/config/company'
               class="absolute bottom-4 right-4 left-4 bg-slate-950/85 backdrop-blur-md text-white rounded-2xl p-4 flex items-center justify-between"
             >
               <div>
-                <p class="text-xs text-brand-400 font-bold">أسطول حديث 2026</p>
-                <p class="text-sm font-extrabold">سيارات مغلقة ومبطنة بالكامل</p>
+                <p class="text-xs text-brand-400 font-bold">أسطول شركة أوناش حمزة</p>
+                <p class="text-sm font-extrabold">أوناش هيدروليك وسيارات مغلقة خدمة 24 ساعة</p>
               </div>
               <span class="px-3 py-1 rounded-xl bg-brand-500 text-xs font-extrabold">
-                مقاسات متعددة
+                جميع الجهات
               </span>
             </div>
           </div>
