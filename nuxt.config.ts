@@ -38,26 +38,9 @@ export default defineNuxtConfig({
         },
         { name: 'theme-color', content: '#f97316' },
         { name: 'robots', content: 'index, follow' },
-        { property: 'og:type', content: 'website' },
         { property: 'og:locale', content: 'ar_EG' },
         { property: 'og:site_name', content: 'أوناش حمزة للنقل والشحن إلى جميع الجهات' },
-        {
-          property: 'og:title',
-          content: 'أوناش حمزة للنقل والشحن إلى جميع الجهات | ونش رفع عفش هيدروليك',
-        },
-        {
-          property: 'og:description',
-          content:
-            'أحدث أوناش رفع الأثاث الهيدروليكية وسيارات النقل المغلقة في الإسكندرية وجميع المحافظات مع فريق متخصص في الفك والتركيب والتغليف الاحترافي.',
-        },
-        { property: 'og:image', content: 'https://awnashhamza.com/images/logo.jpg' },
-        { property: 'og:image:secure_url', content: 'https://awnashhamza.com/images/logo.jpg' },
-        { property: 'og:image:type', content: 'image/jpeg' },
-        { property: 'og:image:width', content: '1024' },
-        { property: 'og:image:height', content: '1024' },
-        { property: 'og:image:alt', content: 'شعار أوناش حمزة للنقل والشحن إلى جميع الجهات' },
         { name: 'twitter:card', content: 'summary_large_image' },
-        { name: 'twitter:image', content: 'https://awnashhamza.com/images/logo.jpg' },
       ],
       link: [
         { rel: 'icon', type: 'image/jpeg', href: '/images/logo.jpg' },

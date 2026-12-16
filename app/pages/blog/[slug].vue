@@ -85,6 +85,13 @@ useSeoMeta({
   ogDescription: article.value.metaDescription,
   ogUrl: requestUrl.href,
   ogImage: articleImageUrl,
+  ogImageSecureUrl: articleImageUrl,
+  ogImageType: 'image/jpeg',
+  ogImageWidth: 1200,
+  ogImageHeight: 675,
+  ogImageAlt: article.value.imageAlt,
+  twitterTitle: article.value.metaTitle,
+  twitterDescription: article.value.metaDescription,
   twitterImage: articleImageUrl,
   articlePublishedTime: article.value.publishedAt,
 })
