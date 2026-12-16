@@ -42,19 +42,19 @@ const currentYear = new Date().getFullYear()
           <h3 class="text-white font-extrabold text-base mb-4">روابط سريعة</h3>
           <ul class="space-y-2.5 text-sm">
             <li>
-              <a href="#services" class="hover:text-brand-400 transition-colors">خدمات الأوناش والنقل</a>
+              <NuxtLink to="/#services" class="hover:text-brand-400 transition-colors">خدمات الأوناش والنقل</NuxtLink>
             </li>
             <li>
-              <a href="#fleet" class="hover:text-brand-400 transition-colors">أسطول الأوناش والسيارات</a>
+              <NuxtLink to="/#fleet" class="hover:text-brand-400 transition-colors">أسطول الأوناش والسيارات</NuxtLink>
             </li>
             <li>
-              <a href="#process" class="hover:text-brand-400 transition-colors">كيف نعمل؟</a>
+              <NuxtLink to="/blog" class="hover:text-brand-400 transition-colors">المدونة ونصائح النقل</NuxtLink>
             </li>
             <li>
-              <a href="#quote" class="hover:text-brand-400 transition-colors">اطلب عرض سعر فوري</a>
+              <NuxtLink to="/#quote" class="hover:text-brand-400 transition-colors">اطلب عرض سعر فوري</NuxtLink>
             </li>
             <li>
-              <a href="#faq" class="hover:text-brand-400 transition-colors">الأسئلة الشائعة</a>
+              <NuxtLink to="/#faq" class="hover:text-brand-400 transition-colors">الأسئلة الشائعة</NuxtLink>
             </li>
           </ul>
         </div>

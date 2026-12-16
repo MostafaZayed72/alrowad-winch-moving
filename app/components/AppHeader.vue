@@ -8,12 +8,12 @@ const mobileOpen = ref(false)
 const { theme, toggleTheme } = useTheme()
 
 const navLinks = [
-  { label: 'الرئيسية', href: '#hero' },
-  { label: 'خدماتنا', href: '#services' },
-  { label: 'الأوناش والأسطول', href: '#fleet' },
-  { label: 'خطوات العمل', href: '#process' },
-  { label: 'آراء العملاء', href: '#testimonials' },
-  { label: 'الأسئلة الشائعة', href: '#faq' },
+  { label: 'الرئيسية', href: '/#hero' },
+  { label: 'خدماتنا', href: '/#services' },
+  { label: 'الأوناش والأسطول', href: '/#fleet' },
+  { label: 'المدونة', href: '/blog' },
+  { label: 'آراء العملاء', href: '/#testimonials' },
+  { label: 'الأسئلة الشائعة', href: '/#faq' },
 ]
 
 function handleScroll() {
