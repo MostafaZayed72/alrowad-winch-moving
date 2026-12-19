@@ -118,10 +118,25 @@ const currentYear = new Date().getFullYear()
       </div>
 
       <div
-        class="mt-12 pt-6 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500"
+        class="mt-12 pt-6 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400"
       >
         <p>© {{ currentYear }} {{ companyConfig.fullName }}. جميع الحقوق محفوظة.</p>
-        <p>مصمم بأعلى معايير الأداء وتجربة المستخدم و SEO</p>
+
+        <a
+          :href="`https://wa.me/201099658770?text=${encodeURIComponent('مرحباً، أريد الاستفسار عن إنشاء موقع مثل موقع أوناش حمزة عبر منصة Zaydex')}`"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="group inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 transition-all shadow-xs hover:shadow-sm"
+          dir="ltr"
+        >
+          <span class="text-[11px] font-bold text-slate-400">Powered by</span>
+          <img
+            src="/images/zaydex/logo-dark.png"
+            alt="Zaydex"
+            class="h-5 w-auto object-contain group-hover:scale-105 transition-transform"
+          />
+          <span class="text-xs font-black text-white tracking-tight">Zaydex</span>
+        </a>
       </div>
     </div>
   </footer>
