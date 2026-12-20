@@ -38,6 +38,7 @@ export default defineNuxtConfig({
         },
         { name: 'theme-color', content: '#f97316' },
         { name: 'robots', content: 'index, follow' },
+        { name: 'google-site-verification', content: 'T3qUjQ2_UrShzXqauUyrGP7u4NxRqmqq9vZ4OjQiNW0' },
         { property: 'og:locale', content: 'ar_EG' },
         { property: 'og:site_name', content: 'أوناش حمزة للنقل والشحن إلى جميع الجهات' },
         { name: 'twitter:card', content: 'summary_large_image' },
