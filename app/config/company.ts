@@ -52,7 +52,7 @@ export const companyConfig = {
   email: 'hmzaelsharkawy66@gmail.com',
   workingHours: 'مفتوح دائماً — خدمة 24 ساعة طوال أيام الأسبوع',
   mainAddress: 'شارع مصطفى كامل، ميامي الجديدة، أمام شركة لبنيتا، الإسكندرية 21637',
-  siteUrl: 'https://awnashhamza.com',
+  siteUrl: 'https://www.awnashhamza.com',
 
   // === إحصائيات الثقة ===
   stats: [
