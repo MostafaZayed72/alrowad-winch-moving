@@ -19,6 +19,7 @@
   html {
     scroll-behavior: smooth;
     font-family: var(--font-sans);
+    text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -26,7 +27,24 @@
   body {
     background-color: #ffffff;
     color: #0f172a;
+    font-weight: 500;
     overflow-x: hidden;
+  }
+
+  button,
+  [role="button"],
+  a,
+  select,
+  summary,
+  input[type="button"],
+  input[type="submit"],
+  input[type="reset"] {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  [aria-disabled="true"] {
+    cursor: not-allowed;
   }
 
   ::selection {
