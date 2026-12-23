@@ -3,7 +3,7 @@ import { computed } from 'vue'
 import { Calendar, Clock, ArrowLeft, BookOpen } from 'lucide-vue-next'
 import { getPublishedArticles, formatArabicDate } from '~/data/articles'
 
-const publishedArticles = computed(() => getPublishedArticles())
+const publishedArticles = computed(() => getPublishedArticles().slice(0, 6))
 </script>
 
 <template>
